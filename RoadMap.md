@@ -5,6 +5,8 @@
 |---------|------------|
 |2.0|Q1 2017|
 
+<em><sup>*</sup> References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based</em>
+
 ### 2.0	Full functional booking application
 		
 - Booking application with Domain Model Pattern, CQRS and ES concepts
