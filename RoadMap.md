@@ -3,7 +3,7 @@
 ## Schedule
 |Release|Time frame|
 |---------|------------|
-|2.0|Q3 2019|
+|2.0|Q2 2020|
 
 <em><sup>*</sup> References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based</em>
 
